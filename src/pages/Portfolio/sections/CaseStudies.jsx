@@ -6,7 +6,7 @@ const caseStudies = [
   {
     title: 'Revolutionizing Healthcare Delivery',
     client: 'MediCare Plus',
-    image: '/case-studies/healthcare.jpg',
+    image: '/hero-image.png',
     challenge: 'The client needed a secure, HIPAA-compliant telemedicine platform that could handle high patient volumes while maintaining excellent performance.',
     solution: 'We developed a scalable React Native app with real-time video consultations, electronic health records, and automated appointment scheduling.',
     outcomes: [
@@ -36,7 +36,7 @@ const caseStudies = [
   {
     title: 'E-commerce Platform Transformation',
     client: 'FashionFlex',
-    image: '/case-studies/ecommerce.jpg',
+    image: '/hero-image.png',
     challenge: "The client's legacy system couldn't handle growing traffic and needed modern features to compete in the fashion e-commerce space.",
     solution: 'We built a high-performance e-commerce platform with AI-powered recommendations, AR try-on features, and seamless payment integration.',
     outcomes: [

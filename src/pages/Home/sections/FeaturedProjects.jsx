@@ -71,7 +71,11 @@ export function FeaturedProjects() {
             transition={{ delay: index * 0.1 }}
           >
             <div className="aspect-video bg-gray-100 relative overflow-hidden">
-              {/* Replace with actual image */}
+            <img
+                src="/hero-image.png"
+                alt="AIYO APPS Hero"
+                className="w-full h-full object-cover"
+              />
               <div className="absolute inset-0 bg-gradient-primary opacity-10 group-hover:opacity-20 transition-opacity" />
             </div>
             <div className="p-6">

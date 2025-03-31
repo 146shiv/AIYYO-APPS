@@ -61,7 +61,6 @@ AIYO APPS is a modern software development company specializing in mobile, web, 
   - Mobile Development
   - Web Development
   - Desktop Applications
-  - Custom Software Solutions
   
 - Why Choose Us
   - Technical Excellence
@@ -77,7 +76,6 @@ AIYO APPS is a modern software development company specializing in mobile, web, 
   - Mobile: Android, iOS, Flutter, React Native
   - Web: React, Angular, Next.js, Vue
   - Desktop: Electron, KMP
-  - Custom: AI, Automation, Fintech, Healthcare
 
 #### 2. Services Page
 Detailed breakdown of services:
@@ -107,14 +105,6 @@ Detailed breakdown of services:
 - Cross-platform Solutions
   - Electron
   - Kotlin Multiplatform
-
-##### Custom Software
-- AI Integration
-- Process Automation
-- Industry Solutions
-  - Fintech
-  - Healthcare
-  - E-commerce
 
 #### 3. Portfolio Page
 - Grid layout of projects

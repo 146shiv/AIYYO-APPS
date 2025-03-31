@@ -38,9 +38,13 @@ export function Hero() {
           transition={{ duration: 0.5, delay: 0.2 }}
           className="relative"
         >
-          <div className="aspect-square rounded-2xl bg-gradient-primary p-1">
+          <div className="aspect-square">
             <div className="w-full h-full bg-white rounded-xl overflow-hidden">
-              {/* Add your hero image or animation here */}
+            <img
+                src="/hero-image.png"
+                alt="AIYO APPS Hero"
+                className="w-full h-full object-cover"
+              />
             </div>
           </div>
 

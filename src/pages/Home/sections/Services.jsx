@@ -23,7 +23,7 @@ const services = [
   },
   {
     title: 'Custom Software',
-    description: 'Tailored software solutions with AI integration, automation, and industry-specific features.',
+    description: 'Tailored software solutions, automation, and industry-specific features.',
     icon: Cpu,
     color: 'text-orange-500',
   },

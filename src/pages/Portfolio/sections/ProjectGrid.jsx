@@ -81,8 +81,12 @@ export function ProjectGrid() {
               onHoverStart={() => setHoveredProject(project.title)}
               onHoverEnd={() => setHoveredProject(null)}
             >
-              {/* Project Image */}
               <div className="aspect-video bg-gray-100 relative overflow-hidden">
+                <img
+                  src="/hero-image.png"
+                  alt="AIYO APPS Hero"
+                  className="w-full h-full object-cover"
+                />
                 <div className="absolute inset-0 bg-gradient-primary opacity-10" />
                 {hoveredProject === project.title && (
                   <motion.div
