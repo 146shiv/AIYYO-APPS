@@ -1,0 +1,196 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    @apply scroll-smooth;
+  }
+  
+  body {
+    @apply bg-dark text-gray-100;
+  }
+
+  ::selection {
+    @apply bg-primary/30 text-white;
+  }
+}
+
+@layer components {
+  .btn {
+    @apply px-6 py-3 rounded-lg font-medium transition-all duration-300 relative overflow-hidden;
+  }
+  
+  .btn-primary {
+    @apply btn bg-gradient-primary text-white shadow-neon-button;
+  }
+  
+  .btn-primary::before {
+    @apply content-[''] absolute inset-0 bg-gradient-primary-soft opacity-0 transition-opacity duration-300;
+  }
+  
+  .btn-primary:hover::before {
+    @apply opacity-100;
+  }
+  
+  .btn-secondary {
+    @apply btn bg-dark-deeper border-2 border-primary/30 text-primary-light hover:border-transparent hover:text-white hover:shadow-neon transition-all;
+  }
+
+  .btn-secondary::before {
+    @apply content-[''] absolute inset-0 bg-gradient-primary opacity-0 transition-opacity duration-300;
+  }
+
+  .btn-secondary:hover::before {
+    @apply opacity-100;
+  }
+
+  .btn-outline {
+    @apply btn border-2 border-primary/30 text-primary-light hover:border-primary hover:text-primary-neon hover:shadow-neon;
+  }
+  
+  .container {
+    @apply mx-auto px-4 sm:px-6 lg:px-8 max-w-7xl;
+  }
+  
+  .section {
+    @apply py-16 sm:py-24;
+  }
+  
+  .heading-1 {
+    @apply text-4xl md:text-5xl font-bold bg-gradient-text bg-clip-text text-transparent;
+  }
+  
+  .heading-2 {
+    @apply text-3xl md:text-4xl font-bold bg-gradient-text bg-clip-text text-transparent;
+  }
+  
+  .heading-3 {
+    @apply text-2xl md:text-3xl font-bold bg-gradient-purple bg-clip-text text-transparent;
+  }
+
+  .card {
+    @apply relative bg-dark-deeper/80 backdrop-blur-sm rounded-xl overflow-hidden border border-accent-purple/10;
+  }
+
+  .card::before {
+    @apply content-[''] absolute inset-0 bg-gradient-primary-soft opacity-0 transition-opacity duration-300;
+  }
+
+  .card:hover::before {
+    @apply opacity-10;
+  }
+
+  .neon-border {
+    @apply relative;
+  }
+
+  .neon-border::after {
+    @apply content-[''] absolute -inset-[1px] rounded-[inherit] bg-gradient-border opacity-0 transition-opacity duration-300;
+  }
+
+  .neon-border:hover::after {
+    @apply opacity-100;
+  }
+
+  .neon-glow {
+    @apply relative transition-all duration-300;
+  }
+
+  .neon-glow::before {
+    @apply content-[''] absolute inset-0 bg-gradient-primary opacity-0 blur-xl transition-opacity duration-300;
+  }
+
+  .neon-glow:hover::before {
+    @apply opacity-20;
+  }
+
+  .text-glow {
+    @apply relative transition-all duration-300;
+  }
+
+  .text-glow::after {
+    @apply content-[''] absolute inset-0 bg-gradient-purple opacity-0 blur-sm transition-opacity duration-300;
+    mix-blend-mode: screen;
+  }
+
+  .text-glow:hover::after {
+    @apply opacity-100;
+  }
+
+  .gradient-border {
+    @apply relative rounded-lg p-[1px] overflow-hidden transition-all duration-300;
+  }
+
+  .gradient-border::before {
+    @apply content-[''] absolute inset-0 bg-gradient-border opacity-70;
+  }
+
+  .gradient-border::after {
+    @apply content-[''] absolute inset-0 bg-dark-deeper rounded-[inherit];
+  }
+
+  .gradient-border:hover {
+    @apply shadow-neon;
+  }
+
+  .gradient-border > * {
+    @apply relative z-10;
+  }
+
+  .purple-link {
+    @apply text-primary-light hover:text-primary-neon transition-colors duration-300 relative;
+  }
+
+  .purple-link::after {
+    @apply content-[''] absolute left-0 -bottom-0.5 w-full h-0.5 bg-gradient-purple transform scale-x-0 origin-left transition-transform duration-300;
+  }
+
+  .purple-link:hover::after {
+    @apply scale-x-100;
+  }
+
+  .gradient-text {
+    @apply bg-gradient-text bg-clip-text text-transparent;
+  }
+
+  .logo-3d {
+    transform-style: preserve-3d;
+    perspective: 1000px;
+  }
+
+  .logo-3d-text {
+    transform: translateZ(20px);
+    text-shadow: 
+      0 1px 0 #ccc,
+      0 2px 0 #c9c9c9,
+      0 3px 0 #bbb,
+      0 4px 0 #b9b9b9,
+      0 5px 0 #aaa,
+      0 6px 1px rgba(0,0,0,.1),
+      0 0 5px rgba(0,0,0,.1),
+      0 1px 3px rgba(0,0,0,.3),
+      0 3px 5px rgba(0,0,0,.2),
+      0 5px 10px rgba(0,0,0,.25),
+      0 10px 10px rgba(0,0,0,.2),
+      0 20px 20px rgba(0,0,0,.15);
+  }
+
+  .logo-glow {
+    filter: drop-shadow(0 0 10px rgba(108,99,255,0.5))
+           drop-shadow(0 0 20px rgba(0,212,255,0.3));
+  }
+
+  .logo-underline {
+    background: linear-gradient(90deg, 
+      rgba(108,99,255,1) 0%,
+      rgba(74,143,255,1) 50%,
+      rgba(0,212,255,1) 100%
+    );
+    box-shadow: 
+      0 0 10px rgba(108,99,255,0.5),
+      0 0 20px rgba(0,212,255,0.3);
+  }
+}
