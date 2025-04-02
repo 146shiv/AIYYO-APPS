@@ -8,19 +8,19 @@ const projects = [
     title: 'E-commerce Mobile App',
     description: 'A cross-platform mobile app built with Flutter for a leading e-commerce brand.',
     category: 'Mobile App',
-    image: '/placeholder.jpg',
+    image: '/ecommerce.jpg',
   },
   {
     title: 'Healthcare Platform',
     description: 'A comprehensive web platform for healthcare providers using React and Node.js.',
     category: 'Web App',
-    image: '/placeholder.jpg',
+    image: '/healthcare.jpg',
   },
   {
     title: 'Desktop Trading Tool',
     description: 'High-performance desktop application for real-time trading using Electron.',
     category: 'Desktop App',
-    image: '/placeholder.jpg',
+    image: '/desktop.jpg',
   },
 ];
 
@@ -72,8 +72,8 @@ export function FeaturedProjects() {
           >
             <div className="aspect-video bg-gray-100 relative overflow-hidden">
             <img
-                src="/hero-image.png"
-                alt="AIYO APPS Hero"
+                src={project.image}  
+                alt={project.title}
                 className="w-full h-full object-cover"
               />
               <div className="absolute inset-0 bg-gradient-primary opacity-10 group-hover:opacity-20 transition-opacity" />

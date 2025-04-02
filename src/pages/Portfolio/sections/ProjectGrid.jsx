@@ -7,7 +7,7 @@ const projects = [
   {
     title: 'E-commerce Mobile App',
     description: 'A feature-rich mobile app for a leading e-commerce brand with personalized recommendations and AR product view.',
-    image: '/projects/ecommerce-app.jpg',
+    image: '/ecommerce.jpg',
     category: 'Mobile Apps',
     tech: ['Flutter', 'Firebase', 'Node.js'],
     link: '#',
@@ -16,7 +16,7 @@ const projects = [
   {
     title: 'Healthcare Platform',
     description: 'Comprehensive healthcare management system with telemedicine and electronic health records.',
-    image: '/projects/healthcare-platform.jpg',
+    image: '/healthcare.jpg',
     category: 'Web Apps',
     tech: ['React', 'Node.js', 'PostgreSQL'],
     link: '#',
@@ -24,7 +24,7 @@ const projects = [
   {
     title: 'AI-Powered Analytics',
     description: 'Machine learning platform for business analytics and predictive modeling.',
-    image: '/projects/ai-analytics.jpg',
+    image: '/AI.jpg',
     category: 'AI & ML',
     tech: ['Python', 'TensorFlow', 'React'],
     link: '#',
@@ -32,7 +32,7 @@ const projects = [
   {
     title: 'Cross-platform Desktop App',
     description: 'Professional video editing software built with Electron for Windows and macOS.',
-    image: '/projects/video-editor.jpg',
+    image: '/crossplatform.jpg',
     category: 'Desktop Apps',
     tech: ['Electron', 'React', 'FFmpeg'],
     link: '#',
@@ -41,7 +41,7 @@ const projects = [
   {
     title: 'Enterprise Resource Planning',
     description: 'Custom ERP solution for manufacturing industry with real-time monitoring.',
-    image: '/projects/erp-system.jpg',
+    image: '/ERP.png',
     category: 'Enterprise',
     tech: ['Angular', 'Spring Boot', 'PostgreSQL'],
     link: '#',
@@ -49,7 +49,7 @@ const projects = [
   {
     title: 'Fintech Mobile App',
     description: 'Secure mobile banking application with biometric authentication and instant transfers.',
-    image: '/projects/fintech-app.jpg',
+    image: '/fintechmobile.jpeg',
     category: 'Mobile Apps',
     tech: ['Kotlin', 'Spring Boot', 'PostgreSQL'],
     link: '#',
@@ -83,8 +83,8 @@ export function ProjectGrid() {
             >
               <div className="aspect-video bg-gray-100 relative overflow-hidden">
                 <img
-                  src="/hero-image.png"
-                  alt="AIYO APPS Hero"
+                 src={project.image}  // ✅ Correct: Uses the correct image path from the array
+                 alt={project.title}
                   className="w-full h-full object-cover"
                 />
                 <div className="absolute inset-0 bg-gradient-primary opacity-10" />

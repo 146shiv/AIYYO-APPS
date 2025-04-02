@@ -89,9 +89,9 @@ export function WhyChooseUs() {
           <div className="aspect-square">
             <div className="w-full h-full bg-white rounded-xl overflow-hidden">
             <img
-                src="/hero-image.png"
+                src="/hero.png"
                 alt="AIYO APPS Hero"
-                className="w-full h-full object-cover"
+                className="w-full h-200 object-cover"
               />
             </div>
           </div>

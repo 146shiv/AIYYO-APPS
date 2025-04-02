@@ -3,6 +3,7 @@ import { ArrowRight } from 'lucide-react';
 import { Section } from '../../../components/ui/Section';
 import { Button } from '../../../components/ui/Button';
 
+
 export function Hero() {
   return (
     <Section className="pt-24 pb-16 overflow-hidden">
@@ -41,9 +42,9 @@ export function Hero() {
           <div className="aspect-square">
             <div className="w-full h-full bg-white rounded-xl overflow-hidden">
             <img
-                src="/hero-image.png"
+                src="/hero.png"
                 alt="AIYO APPS Hero"
-                className="w-full h-full object-cover"
+                className="w-full h-200 object-cover"
               />
             </div>
           </div>
