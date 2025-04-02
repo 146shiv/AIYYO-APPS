@@ -21,7 +21,7 @@ export function Hero() {
             that help businesses thrive in the digital age.
           </p>
           <div className="mt-8 flex flex-wrap gap-4">
-            <Button size="lg" className="flex items-center gap-2">
+            <Button size="lg" className="flex items-center gap-2 hover:bg-white">
               Start Your Project
               <ArrowRight className="w-5 h-5" />
             </Button>
