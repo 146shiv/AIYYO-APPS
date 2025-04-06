@@ -20,10 +20,8 @@ export function Navbar() {
       <div className="absolute inset-0 bg-gradient-glow opacity-30"></div>
       <nav className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative" aria-label="Global">
         <div className="flex h-16 items-center justify-between">
-          {/* Logo */}
-          <div className="flex-shrink-0">
-            <span style={{ fontSize: '30px', fontWeight: 'bold', background: 'linear-gradient(135deg, #6C63FF, #00D4FF)', WebkitBackgroundClip: 'text', color: 'transparent' }}>AIYO APPS</span>
-          </div>
+      
+          
 
           {/* Mobile menu button */}
           <div className="flex lg:hidden">
@@ -90,7 +88,9 @@ export function Navbar() {
         <div className="fixed inset-0 z-50 bg-black/20 backdrop-blur-sm" />
         <div className="fixed inset-y-0 right-0 z-50 w-full overflow-y-auto bg-dark-deeper/95 px-6 py-6 sm:max-w-sm sm:ring-1 sm:ring-accent-purple/20">
           <div className="flex items-center justify-between">
-            <span style={{ fontSize: '30px', fontWeight: 'bold', background: 'linear-gradient(135deg, #6C63FF, #00D4FF)', WebkitBackgroundClip: 'text', color: 'transparent' }}>AIYO APPS</span>
+            <span style={{ fontSize: '30px', fontWeight: 'bold', background: 'linear-gradient(135deg, #6C63FF, #00D4FF)', WebkitBackgroundClip: 'text', color: 'transparent' }}>
+              
+            </span>
             <button
               type="button"
               className="-m-2.5 rounded-md p-2.5 text-gray-300 hover:text-primary-neon transition-colors"

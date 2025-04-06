@@ -24,7 +24,7 @@
   }
   
   .btn-primary {
-    @apply btn bg-gradient-primary text-black font-bold shadow-neon-button;
+    @apply btn bg-gradient-primary text-white font-bold shadow-neon-button;
   }
 }
   
@@ -33,11 +33,11 @@
   }
   
   .btn-primary:hover{
-    @apply bg-none bg-white text-black font-bold opacity-80;
+    @apply bg-none bg-white text-black font-bold opacity-100;
   }
   
   .btn-secondary {
-    @apply btn bg-gradient-primary  text-black font-bold shadow-neon-button;
+    @apply btn bg-gradient-primary  text-white font-bold shadow-neon-button;
   }
 
   .btn-secondary::before {
@@ -45,7 +45,7 @@
   }
 
   .btn-secondary:hover{
-    @apply bg-none opacity-100;
+    @apply bg-none opacity-100 text-black font-bold;
   }
 
   .btn-outline {

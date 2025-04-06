@@ -1,6 +1,6 @@
 import React from 'react';
 import { Link } from 'react-router-dom';
-import { Facebook, Twitter, Instagram, Linkedin, Mail, Phone, MapPin } from 'lucide-react';
+import { FacebookIcon, Twitter, InstagramIcon, Linkedin, Mail, Phone, MapPin,Github } from 'react-icons';
 
 const navigation = {
   main: [
@@ -11,10 +11,12 @@ const navigation = {
     { name: 'Contact', href: '/contact' },
   ],
   social: [
-    { name: 'Facebook', href: '#', icon: Facebook },
-    { name: 'Twitter', href: '#', icon: Twitter },
-    { name: 'Instagram', href: '#', icon: Instagram },
+    { name: 'Facebook', href: '#', icon: FacebookIcon },
+    { name: 'Twitter', href: 'https://www.x.com/AiyoApps', icon: Twitter },
+    { name: 'Instagram', href: '#', icon: InstagramIcon },
     { name: 'LinkedIn', href: '#', icon: Linkedin },
+    {name: 'Github', href: 'https://github.com/Aiyoapps', icon: Github}
+
   ],
 };
 
@@ -36,13 +38,17 @@ export function Footer() {
             <div className="flex space-x-6">
               {navigation.social.map((item) => (
                 <a
-                  key={item.name}
-                  href={item.href}
-                  className="text-gray-400 hover:text-primary-neon transition-colors"
-                >
-                  <span className="sr-only">{item.name}</span>
-                  <item.icon className="h-6 w-6" aria-hidden="true" />
-                </a>
+                key={item.name}
+                href={item.href}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="text-gray-400 hover:text-primary-neon transition-colors"
+              >
+                <span className="sr-only">{item.name}</span>
+               
+                <item.icon size={24} />
+
+              </a>
               ))}
             </div>
           </div>

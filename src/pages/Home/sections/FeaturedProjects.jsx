@@ -53,10 +53,10 @@ export function FeaturedProjects() {
           viewport={{ once: true }}
           transition={{ delay: 0.2 }}
         >
-          <Button variant="secondary" className="flex items-center gap-2">
+          {/* <Button variant="secondary" className="flex items-center gap-2">
             View All Projects
             <ArrowUpRight className="w-4 h-4" />
-          </Button>
+          </Button> */}
         </motion.div>
       </div>
 

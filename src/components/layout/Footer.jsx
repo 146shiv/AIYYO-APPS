@@ -1,5 +1,5 @@
 import { Link } from 'react-router-dom';
-import { Github, Linkedin, Twitter } from 'lucide-react';
+import { Github, Linkedin, Twitter, Instagram, Facebook, Youtube, SunMedium } from 'lucide-react';
 
 const navigation = {
   main: [
@@ -16,21 +16,13 @@ const navigation = {
     { name: 'Custom Software', href: '/services#custom' },
   ],
   social: [
-    {
-      name: 'GitHub',
-      href: '#',
-      icon: Github,
-    },
-    {
-      name: 'LinkedIn',
-      href: '#',
-      icon: Linkedin,
-    },
-    {
-      name: 'Twitter',
-      href: '#',
-      icon: Twitter,
-    },
+    { name: 'GitHub', href: 'https://github.com/Aiyoapps', icon: Github },
+    { name: 'LinkedIn', href: '#', icon: Linkedin },
+    { name: 'Twitter', href: 'https://x.com/AiyoApps', icon: Twitter },
+    { name: 'Instagram', href: '#', icon: Instagram },
+    { name: 'Facebook', href: '#', icon: Facebook },
+    { name: 'Youtube', href: 'https://www.youtube.com/@AIYOAPPS', icon: Youtube },
+    { name: 'Medium', href: 'https://medium.com/@aiyoapps', icon: SunMedium },
   ],
 };
 
@@ -96,17 +88,24 @@ export function Footer() {
             <div className="flex space-x-6 mt-4 md:mt-0">
               {navigation.social.map((item) => {
                 const Icon = item.icon;
+                // console.log(item.href);
+                
+                
                 return (
                   <a
                     key={item.name}
                     href={item.href}
-                    className="text-gray-400 hover:text-primary-neon transition-colors duration-200"
+                    className="text-gray-400 hover:text-primary-neon transition-colors duration-200 relative z-10"
                     target="_blank"
                     rel="noopener noreferrer"
+                    // onClick={(e) => {
+                    //   console.log("Clicked Link:", item.href);
+                    // }}
                   >
-                    <span className="sr-only">{item.name}</span>
-                    <Icon className="h-5 w-5" />
+                    <Icon className="h-6 w-6 cursor-pointer" aria-hidden="true" />
+                    
                   </a>
+                  
                 );
               })}
             </div>
@@ -115,4 +114,4 @@ export function Footer() {
       </div>
     </footer>
   );
-} 
+}

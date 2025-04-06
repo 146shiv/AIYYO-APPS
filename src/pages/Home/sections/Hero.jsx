@@ -14,8 +14,8 @@ export function Hero() {
           animate={{ opacity: 1, x: 0 }}
           transition={{ duration: 0.5 }}
         >
-          <h1 className="heading-1 bg-gradient-primary text-transparent bg-clip-text">
-            Transforming Ideas into Digital Reality
+          <h1 className="heading-1 bg-gradient-primary text-transparent bg-clip-text pb-2">
+          Smarter Solutions, Better Experiences.
           </h1>
           <p className="mt-6 text-lg text-gray-600 max-w-xl">
             We specialize in creating exceptional mobile, web, and desktop applications
@@ -26,9 +26,9 @@ export function Hero() {
               Start Your Project
               <ArrowRight className="w-5 h-5" />
             </Button>
-            <Button variant="secondary" size="lg">
+            {/* <Button variant="secondary" size="lg" >
               View Our Work
-            </Button>
+            </Button> */}
           </div>
         </motion.div>
 
