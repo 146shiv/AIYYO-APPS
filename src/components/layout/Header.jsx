@@ -10,6 +10,8 @@ const navigation = [
   { name: 'Portfolio', href: '/portfolio' },
   { name: 'About', href: '/about' },
   { name: 'Contact', href: '/contact' },
+  { name: 'Pricing', href: '/pricing' },
+
 ];
 
 export function Header() {
@@ -25,8 +27,13 @@ export function Header() {
       <nav className="container mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex items-center justify-between h-16">
           {/* Logo */}
-          <div>
+          {/* <div>
             <img src="logo.jpg" alt="AIYO APPS" className="h-55 w-40 object-contain" />
+          </div> */}
+          <div className="max-w-md px-4 py-2">
+            <h1 className="text-5xl font-bold text-center">
+                AIYO APPS
+              </h1>
           </div>
 
           {/* Desktop Navigation */}

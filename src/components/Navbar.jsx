@@ -9,6 +9,7 @@ const navigation = [
   { name: 'Portfolio', href: '/portfolio' },
   { name: 'About', href: '/about' },
   { name: 'Contact', href: '/contact' },
+  {name: 'Pricing' , href: '/pricing'}
 ];
 
 export function Navbar() {

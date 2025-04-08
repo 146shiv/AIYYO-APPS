@@ -11,10 +11,10 @@ const navigation = {
     { name: 'Contact', href: '/contact' },
   ],
   social: [
-    { name: 'Facebook', href: '#', icon: FacebookIcon },
+    { name: 'Facebook', href: 'https://www.facebook.com/aiyoapps/', icon: FacebookIcon },
     { name: 'Twitter', href: 'https://www.x.com/AiyoApps', icon: Twitter },
-    { name: 'Instagram', href: '#', icon: InstagramIcon },
-    { name: 'LinkedIn', href: '#', icon: Linkedin },
+    { name: 'Instagram', href: 'https://www.instagram.com/aiyoapps/', icon: InstagramIcon },
+    { name: 'LinkedIn', href: 'https://www.linkedin.com/company/aiyoapps/', icon: Linkedin },
     {name: 'Github', href: 'https://github.com/Aiyoapps', icon: Github}
 
   ],

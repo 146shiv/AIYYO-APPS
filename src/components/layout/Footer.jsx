@@ -1,5 +1,6 @@
 import { Link } from 'react-router-dom';
-import { Github, Linkedin, Twitter, Instagram, Facebook, Youtube, SunMedium } from 'lucide-react';
+import { Github, Linkedin, Twitter, Instagram, Facebook, Youtube} from 'lucide-react';
+
 
 const navigation = {
   main: [
@@ -17,12 +18,15 @@ const navigation = {
   ],
   social: [
     { name: 'GitHub', href: 'https://github.com/Aiyoapps', icon: Github },
-    { name: 'LinkedIn', href: '#', icon: Linkedin },
+    { name: 'LinkedIn', href: 'https://www.linkedin.com/company/aiyoapps/', icon: Linkedin },
     { name: 'Twitter', href: 'https://x.com/AiyoApps', icon: Twitter },
-    { name: 'Instagram', href: '#', icon: Instagram },
-    { name: 'Facebook', href: '#', icon: Facebook },
+    { name: 'Instagram', href: 'https://www.instagram.com/aiyoapps/', icon: Instagram },
+    { name: 'Facebook', href: ' https://www.facebook.com/aiyoapps/', icon: Facebook },
     { name: 'Youtube', href: 'https://www.youtube.com/@AIYOAPPS', icon: Youtube },
-    { name: 'Medium', href: 'https://medium.com/@aiyoapps', icon: SunMedium },
+    
+    
+    
+    
   ],
 };
 
