@@ -1,14 +1,13 @@
 {
-  "name": "aiyo-app-website",
+  "name": "aiyo-apps-website",
   "version": "0.1.0",
   "private": true,
   "dependencies": {
     "@headlessui/react": "^1.7.18",
-    "@testing-library/dom": "^9.3.4",
     "@testing-library/jest-dom": "^6.4.2",
     "@testing-library/react": "^14.2.1",
     "@testing-library/user-event": "^14.5.2",
-    "aiyo-app-website": "file:",
+    "aiyo-apps-website": "file:",
     "clsx": "^2.1.0",
     "framer-motion": "^11.0.8",
     "lucide-react": "^0.358.0",
